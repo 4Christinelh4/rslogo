@@ -67,8 +67,8 @@ The turtle starts at the center of the canvas, heading north (0 degrees), pen up
 ```
 src/
 ├── main.rs               # Entry point, CLI argument parsing, image output
+├── parser.rs              # Command dispatcher (module root)
 └── parser/
-    ├── mod.rs             # Command dispatcher
     ├── turtle.rs          # Turtle state management
     ├── constant.rs        # Command keyword constants and data types
     ├── helper.rs          # Parsing utilities
