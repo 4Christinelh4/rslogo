@@ -168,7 +168,15 @@ Define reusable procedures with arguments. Procedures execute with their own var
 
 ### Arithmetic
 
-Infix operators supported in expressions: `+`, `-`, `*`, `/`
+Prefix operators supported in expressions: `+`, `-`, `*`, `/`
+
+Operators precede their operands (prefix notation):
+
+```logo
+FORWARD + "5 "3       // moves forward by 8
+MAKE "X * "2 "6       // sets X to 12
+FORWARD + * "2 "3 "1  // nested: (2*3)+1 = 7
+```
 
 ### Syntax Rules
 
@@ -249,8 +257,8 @@ rslogo/
 ├── README.md
 ├── src/
 │   ├── main.rs             # CLI argument parsing, file I/O, image output
+│   ├── parser.rs           # Command dispatcher (turtle_move loop)
 │   └── parser/
-│       ├── mod.rs           # Command dispatcher (turtle_move loop)
 │       ├── turtle.rs        # Turtle state machine (position, heading, pen, vars)
 │       ├── constant.rs      # Command string constants, types, utility functions
 │       ├── helper.rs        # Value parsing, MAKE/ADDASSIGN, control flow handling
